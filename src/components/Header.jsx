@@ -148,9 +148,6 @@ function Header() {
               <span>Dashboard</span>
             </Link>
           )}
-          {!user && (
-            <Link to={`/${routes.login}`} className="login-link mobile-visible" onClick={closeMobileMenu}>Login</Link>
-          )}
         </nav>
         {!user && (
           <Link to={`/${routes.login}`} className="login-link">Login</Link>
